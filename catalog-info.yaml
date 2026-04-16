@@ -1,10 +1,10 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: juice-shop
-  namespace: mend-crest-data
+  name: service-svc-692
+  namespace: MendPerformance
   annotations:
-    github.com/project-slug: mend-crest-data/juice-shop
+    github.com/project-slug: MendPerformance/service-svc-692
 spec:
   type: service
   lifecycle: unknown
